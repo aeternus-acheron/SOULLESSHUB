@@ -37,6 +37,11 @@ local SCRIPTS = {
     [10773907070] = {
         name = "Rochess",
         url = "https://raw.githubusercontent.com/aeternus-acheron/chess/refs/heads/main/chess"
+    },
+
+    [6035872082] = {
+        name = "Rivals",
+        url = "https://raw.githubusercontent.com/aeternus-acheron/hub/refs/heads/main/ugh"
     }
 }
 
