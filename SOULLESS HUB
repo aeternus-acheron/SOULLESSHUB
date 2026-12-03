@@ -42,6 +42,11 @@ local SCRIPTS = {
     [6035872082] = {
         name = "Rivals",
         url = "https://raw.githubusercontent.com/aeternus-acheron/hub/refs/heads/main/ugh"
+    },
+
+    [10764627709] = {
+        name = "New Game",
+        url = "https://raw.githubusercontent.com/aeternus-acheron/uhhhh/refs/heads/main/dx"
     }
 }
 
