@@ -1,4 +1,4 @@
-
+```lua
 -- SOULLESS SCRIPTS | CENTRAL LOADER
 -- One loadstring for all supported experiences.
 -- Uses Roblox Universe IDs (game.GameId).
@@ -44,14 +44,9 @@ local SCRIPTS = {
         url = "https://raw.githubusercontent.com/aeternus-acheron/hub/refs/heads/main/ugh"
     },
 
-    [10764627709] = {
-        name = "New Game",
-        url = "https://raw.githubusercontent.com/aeternus-acheron/uhhhh/refs/heads/main/dx"
-    },
-
-    [10155360168] = {
-        name = "Illegal Soccer",
-        url = "https://raw.githubusercontent.com/aeternus-acheron/il/refs/heads/main/jb"
+    [4777817887] = {
+        name = "Blade Ball",
+        url = "https://raw.githubusercontent.com/aeternus-acheron/bb/refs/heads/main/ball"
     }
 }
 
@@ -97,3 +92,4 @@ if not ran then
     warn("[Soulless Scripts] " .. selected.name .. " stopped with an error:")
     warn(tostring(runtimeError))
 end
+```
